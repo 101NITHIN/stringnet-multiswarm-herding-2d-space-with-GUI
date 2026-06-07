@@ -1,0 +1,72 @@
+
+####################################################
+Run logged: 2026-06-07 17:47:32
+####################################################
+
+StringNet Herding Simulation — Final Report
+====================================================
+
+RUN SUMMARY
+----------------------------------------------------
+Termination reason     : user stop
+Final phase            : ENCLOSING
+Tick number            : 595
+Total sim time (s)     : 130.9000
+
+FORCES
+----------------------------------------------------
+Total attackers        : 15
+Total defenders        : 16
+Clusters detected      : 4
+Clusters fully enclosed: 1
+
+ATTACKERS
+----------------------------------------------------
+Captured (total)       : 3
+  In safe area         : 0
+  Enclosed (ring done) : 3
+Still free             : 12
+Breached protected area: 4
+  Enclosed IDs         : A4, A6, A8
+  PA breach IDs        : A0, A2, A11, A14
+
+DEFENDERS
+----------------------------------------------------
+Lost (inside PA)       : 0
+Active                 : 16
+
+
+####################################################
+Run logged: 2026-06-07 18:38:05
+####################################################
+
+StringNet Herding Simulation — Final Report
+====================================================
+
+RUN SUMMARY
+----------------------------------------------------
+Termination reason     : user stop
+Final phase            : ENCLOSING
+Tick number            : 330
+Total sim time (s)     : 72.6000
+
+FORCES
+----------------------------------------------------
+Total attackers        : 6
+Total defenders        : 10
+Clusters detected      : 2
+Clusters fully enclosed: 0
+
+ATTACKERS
+----------------------------------------------------
+Captured (total)       : 0
+  In safe area         : 0
+  Enclosed (ring done) : 0
+Still free             : 6
+Breached protected area: 0
+
+DEFENDERS
+----------------------------------------------------
+Lost (inside PA)       : 0
+Active                 : 10
+
